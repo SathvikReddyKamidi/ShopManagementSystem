@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(135deg, #ffeaf4, #e0f7ff);
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.top-bar {
+  background: #ff8fb1;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  padding: 2rem;
+}
+
+.auth-card, .dashboard {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+input, select, textarea {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  background: #ccc;
+  color: #333;
+  font-weight: 600;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.btn.primary {
+  background: #ff8fb1;
+  color: white;
+}
+
+.btn.danger {
+  background: #ff5c5c;
+  color: white;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.2rem;
+  margin-top: 1rem;
+}
+
+.card {
+  background: #fff9fb;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 0.7rem;
+  margin-bottom: 0.5rem;
+  object-fit: cover;
+  max-height: 160px;
+}
+
+.price {
+  font-weight: 700;
+  color: #ff5c8a;
+}
+
+.cart {
+  margin-top: 1.5rem;
+}
+
+.switch span {
+  color: #ff5c8a;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin-top: 0.5rem;
+}
+
+.admin-section {
+  margin-top: 2rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.orders-list {
+  list-style: none;
+  padding: 0;
+}
+
+.orders-list li {
+  background: #fff9fb;
+  margin-bottom: 0.5rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.6rem;
+}
